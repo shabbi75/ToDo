@@ -1,0 +1,18 @@
+.todo-container {
+    max-width: 400px;
+    margin: 1rem auto;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+  
+  .todo-container input {
+    width: 70%;
+    padding: 6px;
+    margin-right: 8px;
+  }
+  
+  .todo-container button {
+    padding: 6px 12px;
+    margin-left: 4px;
+  }
